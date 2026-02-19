@@ -1,6 +1,6 @@
 ### Check out the differences between FED3 versions
 
-FED3.2 is the most up to date version of the classic [FED3]((https://github.com/KravitzLabDevices/FED3), the Feeding Experimentation Device, with some optional logging of environmental variables. It is available for purchase from the Open Ephys Store.
+FED3.2 is the most up to date version of the classic [FED3](https://github.com/KravitzLabDevices/FED3), the Feeding Experimentation Device, with some optional logging of environmental variables. It is available for purchase from the Open Ephys Store.
 
 Here is a comparison between different versions of FED3:
 
@@ -84,6 +84,6 @@ Here is a comparison between different versions of FED3:
 
 
 
-A related project, [FED4]((https://github.com/KravitzLabDevices/FED4), extends the basic feeding experimentation functionality by integrating comprehensive environmental monitoring, data logging, and wireless capabilities. Currently, FED4 is only available for self-assembly.
+A related project, [FED4](https://github.com/KravitzLabDevices/FED4), extends the basic feeding experimentation functionality by integrating comprehensive environmental monitoring, data logging, and wireless capabilities. Currently, FED4 is only available for self-assembly.
 
 Read [Comparing FED3 to FED4](https://github.com/KravitzLabDevices/FED4/wiki/Comparison) to understand differences between these two FED generations.
