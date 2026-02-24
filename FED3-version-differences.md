@@ -23,7 +23,7 @@ Here is a comparison between different versions of FED3:
 
   <tr>
     <td><strong>Core purpose</strong></td>
-    <td>Feeding experimentation device<br>and basic environmental logging</td>
+    <td>Feeding experimentation device<br>and environmental logging</td>
     <td>Feeding experimentation device</td>
   </tr>
 
@@ -34,15 +34,9 @@ Here is a comparison between different versions of FED3:
   </tr>
 
   <tr>
-    <td><strong>USB connector</strong></td>
-    <td>USB-C</td>
-    <td>Micro-B USB</td>
-  </tr>
-
-  <tr>
-    <td><strong>Connectivity</strong></td>
-    <td>Single side port for charging &amp; programming</td>
-    <td>Separate charging port (side) &amp; programming port (bottom)</td>
+    <td><strong>USB connectivity</strong></td>
+    <td>1x USB-C<br>Single port (side) for charging &amp; programming</td>
+    <td>2x Micro-B USB<br>Separate charging (side) &amp; programming ports (bottom)</td>
   </tr>
 
   <tr>
@@ -53,7 +47,7 @@ Here is a comparison between different versions of FED3:
 
   <tr>
     <td><strong>Additional sensors</strong></td>
-    <td>Standard I2C connector, e.g. for AHT20 temperature &amp; humidity sensor)</td>
+    <td>Standard I2C connector, e.g. for AHT20 temperature &amp; humidity sensor</td>
     <td>No additional sensor interface</td>
   </tr>
 
@@ -64,8 +58,8 @@ Here is a comparison between different versions of FED3:
   </tr>
 
   <tr>
-    <td><strong>Case</strong></td>
-    <td colspan="2" align="center">No difference in 3D printed case</td>
+    <td><strong>External case</strong></td>
+    <td colspan="2" align="center">No difference in 3D printed external case</td>
   </tr>
 
   <tr>
