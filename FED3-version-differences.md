@@ -58,8 +58,8 @@ Here is a comparison between different versions of FED3:
   </tr>
 
   <tr>
-    <td><strong>External case</strong></td>
-    <td colspan="2" align="center">No difference in 3D printed external case</td>
+    <td><strong>Case</strong></td>
+    <td colspan="2" align="center">No difference in external case and mounts.<br>Internal changes to the case require different 3D files.</td>
   </tr>
 
   <tr>
